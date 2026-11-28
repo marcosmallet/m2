@@ -31,7 +31,7 @@ const SITE_CONFIG = {
 };
 ```
 
-Altere esses valores para trocar telefone, e-mail, nome da empresa e mensagem inicial do WhatsApp.
+Altere o telefone, o e-mail e a mensagem inicial do WhatsApp nesse arquivo. Ao trocar o telefone ou o e-mail, atualize também os links de `index.html`, usados quando o JavaScript está desativado.
 
 ## Onde editar textos
 
@@ -40,11 +40,10 @@ O conteúdo da landing fica em `index.html`, organizado por seções:
 - Header
 - Hero
 - Serviços
-- Benefícios
 - Como funciona
 - Exemplos de soluções
-- CTA
 - FAQ
+- Contato
 - Footer
 
 ## Onde editar imagens e marca
@@ -67,7 +66,8 @@ Os assets ficam em:
 - `favicon.ico`
 - `favicon.png`
 - `apple-touch-icon.png`
-- `assets/images/hero-ai-automation.png`
+- `assets/images/m2-hero.webp` e `assets/images/m2-hero-640.webp`, imagens de abertura para telas maiores e celulares
+- `assets/brand/logo-mark-home.webp`, versão leve do símbolo da marca na página inicial
 
 O arquivo `assets/brand/logo-mark-header.png` é a fonte principal do padrão atual da marca. Os demais arquivos são derivados exportados para header/footer, redes sociais, favicon, Apple touch icon, compatibilidade e composições visuais.
 
@@ -76,11 +76,13 @@ O arquivo `assets/brand/logo-mark-header.png` é a fonte principal do padrão at
 ```text
 .
 ├── index.html
-├── styles.css
+├── home.css
+├── styles.css        # Estilos usados pela página /avaliar/
 ├── script.js
 ├── README.md
 ├── assets/
 │   ├── brand/
+│   ├── fonts/
 │   └── images/
 └── tools/
     └── export-assets.js
@@ -90,7 +92,7 @@ O arquivo `assets/brand/logo-mark-header.png` é a fonte principal do padrão at
 
 O projeto final não precisa de build. O script abaixo é apenas utilitário para gerar os derivados a partir de `assets/brand/logo-mark-header.png`, caso você altere a marca.
 
-Ele recria os SVGs derivados, PNGs, favicons, `favicon.ico`, imagem social, ícone customizado do WhatsApp e atualiza o badge de marca dentro do hero. Requer o pacote `sharp` disponível no ambiente Node. Se necessário:
+Ele recria os SVGs derivados, PNGs, favicons, `favicon.ico`, imagem social, ícone customizado do WhatsApp e atualiza a arte de abertura anterior (`hero-ai-automation.png`). Requer o pacote `sharp` disponível no ambiente Node. Se necessário:
 
 ```powershell
 npm install --save-dev sharp
