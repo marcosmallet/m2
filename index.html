@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="color-scheme" content="only light" />
+    <meta name="color-scheme" content="light" />
     <title>M2 Soluções com IA | Sites, bots e automações para negócios</title>
     <meta
       name="description"
@@ -16,7 +16,7 @@
     <meta property="og:title" content="M2 Soluções com IA" />
     <meta
       property="og:description"
-      content="Soluções digitais com IA para vender mais, atender melhor e economizar tempo."
+      content="Sites, automações de atendimento no WhatsApp e sistemas sob medida para empresas."
     />
     <meta property="og:url" content="https://m2solucoes.online/" />
     <meta property="og:image" content="https://m2solucoes.online/assets/brand/social-preview.png" />
@@ -32,12 +32,12 @@
     <meta name="twitter:title" content="M2 Soluções com IA" />
     <meta
       name="twitter:description"
-      content="Soluções digitais com IA para vender mais, atender melhor e economizar tempo."
+      content="Sites, automações de atendimento no WhatsApp e sistemas sob medida para empresas."
     />
     <meta name="twitter:image" content="https://m2solucoes.online/assets/brand/social-preview.png" />
     <meta name="twitter:image:alt" content="Logo da M2 Soluções com IA" />
     <meta name="twitter:url" content="https://m2solucoes.online/" />
-    <meta name="theme-color" content="#071629" />
+    <meta name="theme-color" content="#081a2d" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png" />
     <link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg" />
@@ -51,15 +51,10 @@
         "url": "https://m2solucoes.online/",
         "logo": "https://m2solucoes.online/assets/brand/logo-square.png",
         "image": "https://m2solucoes.online/assets/brand/social-preview.png",
-        "description": "Soluções digitais com IA para vender mais, atender melhor e economizar tempo."
+        "description": "Sites, automações de atendimento no WhatsApp e sistemas sob medida para empresas."
       }
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-V2C0DVR9V7"></script>
     <script>
@@ -70,256 +65,164 @@
       gtag("js", new Date());
       gtag("config", "G-V2C0DVR9V7");
     </script>
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="home.css" />
   </head>
   <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-    <header class="site-header" data-header>
-      <nav class="nav-shell" aria-label="Navegação principal">
-        <a class="brand-link" href="#inicio" aria-label="M2 Soluções com IA - Início">
-          <img src="assets/brand/logo-mark-header.png" alt="" width="435" height="403" />
-          <span class="brand-wordmark" aria-hidden="true">
-            <span>Soluções com</span>
-            <span class="brand-ia">IA</span>
-          </span>
+    <header class="site-header">
+      <nav class="container nav" aria-label="Navegação principal">
+        <a class="brand" href="#inicio" aria-label="M2 Soluções com IA, início">
+          <img src="assets/brand/logo-mark-home.webp" alt="" width="96" height="89" />
+          <span>M2 Soluções <span>com IA</span></span>
         </a>
-
-        <button
-          class="nav-toggle"
-          type="button"
-          aria-label="Abrir menu"
-          aria-expanded="false"
-          aria-controls="primary-menu"
-          data-nav-toggle
-        >
-          <span></span>
-          <span></span>
-          <span></span>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" data-nav-toggle>
+          Menu
         </button>
-
         <div class="nav-panel" id="primary-menu" data-nav-panel>
           <ul class="nav-list">
-            <li><a href="#inicio">Início</a></li>
-            <li><a href="#servicos">Serviços</a></li>
-            <li><a href="#beneficios">Benefícios</a></li>
+            <li><a href="#servicos">Soluções</a></li>
             <li><a href="#como-funciona">Como funciona</a></li>
-            <li><a href="#portfolio">Portfólio</a></li>
-            <li><a href="#contato">Contato</a></li>
+            <li><a href="#portfolio">Aplicações</a></li>
+            <li><a href="#faq">Dúvidas</a></li>
           </ul>
-          <a class="btn btn-small btn-primary" href="#" data-whatsapp-link>Fale pelo WhatsApp</a>
+          <a class="button button-outline" href="#contato">Fale com a M2 <span aria-hidden="true">↗</span></a>
         </div>
       </nav>
     </header>
 
-    <main id="conteudo">
-      <section class="hero section-band dark-band" id="inicio">
-        <div class="hero-grid container">
-          <div class="hero-copy" data-reveal>
-            <p class="eyebrow">IA prática para negócios reais</p>
-            <h1>Venda mais com IA</h1>
-            <p class="hero-subtitle">
-              Sites, atendimento pelo WhatsApp, mensagens automáticas e sistemas simples para
-              vender mais, atender melhor e economizar tempo.
-            </p>
-            <div class="hero-actions" aria-label="Ações principais">
-              <a class="btn btn-primary" href="#" data-whatsapp-link>Solicitar orçamento</a>
-              <a class="btn btn-secondary" href="#servicos">Ver serviços</a>
+    <main id="conteudo" tabindex="-1">
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Sites, automação e IA</p>
+            <h1 id="hero-title">Tecnologia sob medida para o <em>seu negócio.</em></h1>
+            <p>Crie sua presença online, organize o atendimento no WhatsApp e automatize tarefas que tomam tempo da sua equipe.</p>
+            <div class="actions">
+              <a class="button button-primary" href="https://wa.me/5521997224987" data-whatsapp-link>Conversar no WhatsApp <span aria-hidden="true">↗</span></a>
+              <a class="button button-outline" href="#servicos">Explorar soluções <span aria-hidden="true">↓</span></a>
             </div>
-            <ul class="hero-signals" aria-label="Diferenciais da M2">
-              <li>
-                <strong>Atendimento no WhatsApp</strong>
-                <span>Respostas e vendas no canal que seus clientes já usam</span>
-              </li>
-              <li>
-                <strong>Menos tarefas manuais</strong>
-                <span>Rotinas simples para economizar tempo todos os dias</span>
-              </li>
-              <li>
-                <strong>Feito para sua rotina</strong>
-                <span>Do site simples ao controle interno do negócio</span>
-              </li>
-            </ul>
           </div>
-
-          <div class="hero-visual" data-reveal>
-            <img
-              src="assets/images/hero-ai-automation.png"
-              alt="Ilustração tecnológica com IA, automação, mensagens, sites e dashboards conectados"
-              width="1672"
-              height="941"
-            />
-          </div>
+          <picture class="hero-image">
+            <source media="(max-width: 600px)" srcset="assets/images/m2-hero-640.webp" />
+            <img src="assets/images/m2-hero.webp" alt="" width="1100" height="1100" fetchpriority="high" />
+          </picture>
         </div>
       </section>
 
-      <section class="services section-band" id="servicos" aria-labelledby="servicos-title">
+      <section class="section services" id="servicos" aria-labelledby="servicos-title">
         <div class="container">
-          <div class="section-heading" data-reveal>
-            <p class="eyebrow">Serviços</p>
-            <h2 id="servicos-title">Soluções digitais para organizar, vender e atender melhor</h2>
-            <p>
-              Projetos enxutos, objetivos e pensados para o dia a dia de quem precisa ganhar tempo
-              sem depender de ferramentas complexas.
-            </p>
+          <div class="section-heading split-heading">
+            <div>
+              <p class="eyebrow">Soluções</p>
+              <h2 id="servicos-title">Do primeiro contato à operação do dia a dia.</h2>
+            </div>
+            <p>Escolha por onde começar. A M2 desenvolve a solução conforme a rotina, os objetivos e as ferramentas da sua empresa.</p>
           </div>
-
-          <div class="card-grid service-grid">
-            <article class="feature-card" data-reveal>
-              <span class="icon-box" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M4 5h16v11H4z" /><path d="M8 20h8" /><path d="M12 16v4" /></svg>
-              </span>
-              <h3>Criação de sites e landing pages</h3>
-              <p>Páginas profissionais, rápidas e preparadas para transformar visitantes em contatos.</p>
+          <div class="service-grid">
+            <article class="service-card">
+              <span class="service-icon icon-site" aria-hidden="true"></span>
+              <h3>Sites e catálogos digitais</h3>
+              <p>Apresente seus serviços com clareza e facilite o próximo passo do cliente.</p>
+              <ul>
+                <li>Sites institucionais e landing pages</li>
+                <li>Catálogos de produtos e serviços</li>
+                <li>Formulários de contato e agendamento</li>
+              </ul>
             </article>
-
-            <article class="feature-card" data-reveal>
-              <span class="icon-box" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M7 8h10" /><path d="M7 12h7" /><path d="M20 5a8 8 0 0 1-8 13H7l-4 3 1.4-4.8A8 8 0 1 1 20 5z" /></svg>
-              </span>
-              <h3>Bots para WhatsApp</h3>
-              <p>Fluxos de conversa para responder dúvidas, qualificar clientes e iniciar vendas.</p>
+            <article class="service-card">
+              <span class="service-icon icon-chat" aria-hidden="true"></span>
+              <h3>Atendimento no WhatsApp</h3>
+              <p>Responda às dúvidas mais comuns e encaminhe conversas para a sua equipe.</p>
+              <ul>
+                <li>Bots e triagem de atendimento</li>
+                <li>Lembretes, confirmações e pós-venda</li>
+                <li>Encaminhamento para atendimento humano</li>
+              </ul>
             </article>
-
-            <article class="feature-card" data-reveal>
-              <span class="icon-box" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M12 3v4" /><path d="M12 17v4" /><path d="M3 12h4" /><path d="M17 12h4" /><circle cx="12" cy="12" r="4" /></svg>
-              </span>
-              <h3>Automação de atendimento</h3>
-              <p>Rotinas automáticas para reduzir tarefas repetitivas e melhorar o tempo de resposta.</p>
-            </article>
-
-            <article class="feature-card" data-reveal>
-              <span class="icon-box" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M7 7h4v4H7z" /><path d="M13 13h4v4h-4z" /><path d="M11 9h4a2 2 0 0 1 2 2v2" /><path d="M13 15H9a2 2 0 0 1-2-2v-2" /></svg>
-              </span>
-              <h3>Integrações com APIs</h3>
-              <p>Conexão entre sistemas, formulários, planilhas, CRMs, pagamentos e ferramentas online.</p>
-            </article>
-
-            <article class="feature-card" data-reveal>
-              <span class="icon-box" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z" /><path d="M9 8h6" /><path d="M9 12h6" /><path d="M9 16h3" /></svg>
-              </span>
-              <h3>Sistemas internos personalizados</h3>
-              <p>Aplicações simples para cadastro, pedidos, agenda, controle e acompanhamento interno.</p>
-            </article>
-
-            <article class="feature-card" data-reveal>
-              <span class="icon-box" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M5 5h14v14H5z" /><path d="M8 8h3v3H8z" /><path d="M13 8h3v3h-3z" /><path d="M8 13h8" /><path d="M8 16h5" /></svg>
-              </span>
-              <h3>Catálogos digitais</h3>
-              <p>Vitrine online para produtos e serviços com contato rápido pelo WhatsApp.</p>
-            </article>
-
-            <article class="feature-card" data-reveal>
-              <span class="icon-box" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M4 19V5" /><path d="M4 19h16" /><path d="M8 16v-5" /><path d="M12 16V8" /><path d="M16 16v-7" /></svg>
-              </span>
-              <h3>Dashboards e relatórios</h3>
-              <p>Painéis para acompanhar vendas, atendimentos, pedidos e indicadores importantes.</p>
-            </article>
-
-            <article class="feature-card" data-reveal>
-              <span class="icon-box" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M12 4a6 6 0 0 0-4 10.5V18h8v-3.5A6 6 0 0 0 12 4z" /><path d="M9 21h6" /><path d="M10 18h4" /></svg>
-              </span>
-              <h3>Consultoria em IA para negócios</h3>
-              <p>Mapeamento de oportunidades reais para aplicar IA com retorno prático.</p>
+            <article class="service-card">
+              <span class="service-icon icon-system" aria-hidden="true"></span>
+              <h3>Sistemas e integrações</h3>
+              <p>Conecte ferramentas, reduza tarefas repetitivas e acompanhe a operação.</p>
+              <ul>
+                <li>Sistemas internos sob medida</li>
+                <li>Integrações via API e painéis de indicadores</li>
+                <li>Consultoria em IA e automação</li>
+              </ul>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="benefits section-band tinted-band" id="beneficios" aria-labelledby="beneficios-title">
-        <div class="container split-grid">
-          <div class="section-heading align-left" data-reveal>
-            <p class="eyebrow">Benefícios</p>
-            <h2 id="beneficios-title">Tecnologia que aparece no resultado, não na complicação</h2>
-            <p>
-              A proposta é simples: tirar peso da rotina, deixar a operação mais organizada e criar
-              caminhos claros para novos clientes chegarem até você.
-            </p>
-            <a class="btn btn-primary" href="#" data-whatsapp-link>Quero automatizar meu atendimento</a>
-          </div>
-
-          <div class="benefit-list" data-reveal>
-            <div class="benefit-item"><span aria-hidden="true"></span><p>Atendimento mais rápido</p></div>
-            <div class="benefit-item"><span aria-hidden="true"></span><p>Redução de tarefas manuais</p></div>
-            <div class="benefit-item"><span aria-hidden="true"></span><p>Mais organização</p></div>
-            <div class="benefit-item"><span aria-hidden="true"></span><p>Mais vendas pelo WhatsApp</p></div>
-            <div class="benefit-item"><span aria-hidden="true"></span><p>Presença digital profissional</p></div>
-            <div class="benefit-item"><span aria-hidden="true"></span><p>Soluções sob medida</p></div>
-            <div class="benefit-item"><span aria-hidden="true"></span><p>Uso prático de inteligência artificial</p></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="process section-band" id="como-funciona" aria-labelledby="process-title">
-        <div class="container">
-          <div class="section-heading" data-reveal>
+      <section class="section process" id="como-funciona" aria-labelledby="process-title">
+        <div class="container process-grid">
+          <div class="section-heading" id="beneficios">
             <p class="eyebrow">Como funciona</p>
-            <h2 id="process-title">Um processo direto, com clareza do começo ao suporte</h2>
+            <h2 id="process-title">Da conversa inicial à entrega.</h2>
+            <p>O trabalho começa pelo problema que você quer resolver. A partir dele, definimos o escopo e o que precisa estar pronto para começar a usar.</p>
           </div>
-
-          <div class="process-grid" aria-label="Etapas do projeto">
-            <article class="process-step" data-reveal><span>01</span><h3>Entendimento da necessidade</h3><p>Conversamos sobre o problema, rotina, público, ferramentas usadas e objetivo comercial.</p></article>
-            <article class="process-step" data-reveal><span>02</span><h3>Proposta da solução</h3><p>Definimos a melhor abordagem, escopo inicial, prazos e o caminho mais simples para começar.</p></article>
-            <article class="process-step" data-reveal><span>03</span><h3>Desenvolvimento e validação</h3><p>A solução é construída em ciclos curtos, com testes e ajustes antes da entrega final.</p></article>
-            <article class="process-step" data-reveal><span>04</span><h3>Entrega, treinamento e suporte</h3><p>Você recebe orientação para usar a solução e suporte para evoluir quando fizer sentido.</p></article>
-          </div>
+          <ol class="process-list">
+            <li><span class="step-number" aria-hidden="true">01</span><div><h3>Entender sua rotina</h3><p>Mapeamos o problema, as ferramentas e as tarefas que tomam mais tempo.</p></div></li>
+            <li><span class="step-number" aria-hidden="true">02</span><div><h3>Definir escopo e prazos</h3><p>Você recebe uma proposta com entregas, prioridades e etapas do projeto.</p></div></li>
+            <li><span class="step-number" aria-hidden="true">03</span><div><h3>Desenvolver e validar</h3><p>Testamos a solução com você, ajustamos o necessário e orientamos sua equipe na entrega.</p></div></li>
+          </ol>
         </div>
       </section>
 
-      <section class="examples section-band dark-band" id="portfolio" aria-labelledby="portfolio-title">
+      <section class="section applications" id="portfolio" aria-labelledby="portfolio-title">
         <div class="container">
-          <div class="section-heading light-heading" data-reveal>
-            <p class="eyebrow">Exemplos de soluções</p>
-            <h2 id="portfolio-title">Ideias prontas para virar projeto</h2>
-            <p>
-              Alguns formatos que podem ser adaptados para lojas locais, condomínios, prestadores de
-              serviço, infoprodutores e empresas com atendimento via WhatsApp.
-            </p>
+          <div class="section-heading split-heading">
+            <div>
+              <p class="eyebrow">Exemplos de aplicação</p>
+              <h2 id="portfolio-title">O que sua empresa pode automatizar?</h2>
+            </div>
+            <p>Três exemplos de projetos que podem ser adaptados à sua empresa.</p>
           </div>
-
-          <div class="example-grid">
-            <article class="example-card" data-reveal><h3>Bot de atendimento para WhatsApp</h3><p>Triagem de clientes, respostas frequentes e encaminhamento para atendimento humano.</p></article>
-            <article class="example-card" data-reveal><h3>Site institucional com formulário</h3><p>Presença profissional com chamada direta para contato, orçamento ou agendamento.</p></article>
-            <article class="example-card" data-reveal><h3>Sistema para controle de pedidos</h3><p>Registro, status, histórico e acompanhamento de pedidos em uma tela simples.</p></article>
-            <article class="example-card" data-reveal><h3>Catálogo online</h3><p>Produtos e serviços organizados em uma vitrine fácil de enviar para clientes.</p></article>
-            <article class="example-card" data-reveal><h3>Automação de mensagens</h3><p>Lembretes, confirmações, pós-venda e comunicação recorrente com menos trabalho manual.</p></article>
-            <article class="example-card" data-reveal><h3>Painel de relatórios de vendas</h3><p>Indicadores visuais para entender demandas, desempenho e oportunidades de melhoria.</p></article>
+          <div class="application-grid">
+            <article><h3>Qualificar novos contatos</h3><p>Coletar informações no WhatsApp e encaminhar a conversa ao responsável com o contexto preenchido.</p></article>
+            <article><h3>Receber pedidos de orçamento</h3><p>Apresentar seus serviços em um site e receber solicitações por formulário ou WhatsApp.</p></article>
+            <article><h3>Acompanhar pedidos e vendas</h3><p>Reunir status, histórico e indicadores em um painel para a equipe consultar em um só lugar.</p></article>
           </div>
         </div>
       </section>
 
-      <section class="cta-section section-band" id="contato" aria-labelledby="cta-title">
-        <div class="container cta-panel" data-reveal>
+      <section class="section faq" id="faq" aria-labelledby="faq-title">
+        <div class="container faq-grid">
+          <div class="section-heading">
+            <p class="eyebrow">Dúvidas</p>
+            <h2 id="faq-title">Perguntas frequentes.</h2>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>Preciso entender de tecnologia para contratar?</summary>
+              <p>Você precisa conhecer a rotina da sua empresa. A M2 ajuda a traduzir o que você quer melhorar em uma solução prática.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Posso começar com um projeto pequeno?</summary>
+              <p>Sim. Um site, um formulário ou uma automação pontual podem resolver a primeira necessidade e evoluir quando fizer sentido.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Dá para integrar as ferramentas que eu já uso?</summary>
+              <p>A M2 avalia as integrações disponíveis nas suas ferramentas e explica o que é possível antes de fechar o escopo.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Como funciona o suporte após a entrega?</summary>
+              <p>A proposta define a orientação de uso, os ajustes e o suporte que fazem parte do projeto.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contato" aria-labelledby="contact-title">
+        <div class="container contact-grid">
           <div>
-            <p class="eyebrow">Próximo passo</p>
-            <h2 id="cta-title">Quer automatizar seu negócio com IA?</h2>
-            <p>Explique sua necessidade e receba uma sugestão de solução personalizada.</p>
+            <p class="eyebrow">Contato</p>
+            <h2 id="contact-title">O que você quer melhorar na sua empresa?</h2>
+            <p>Conte como sua equipe trabalha hoje e o que você gostaria de resolver primeiro.</p>
           </div>
-          <a class="btn btn-primary btn-large" href="#" data-whatsapp-link>Chamar no WhatsApp</a>
-        </div>
-      </section>
-
-      <section class="faq section-band tinted-band" id="faq" aria-labelledby="faq-title">
-        <div class="container faq-layout">
-          <div class="section-heading align-left" data-reveal>
-            <p class="eyebrow">FAQ</p>
-            <h2 id="faq-title">Perguntas frequentes</h2>
-            <p>Respostas rápidas para quem quer começar com clareza e sem travar na parte técnica.</p>
-          </div>
-
-          <div class="faq-list" data-reveal>
-            <article class="faq-item"><h3><button type="button" aria-expanded="false" aria-controls="faq-1">Preciso entender de tecnologia para contratar?<span aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-1"><p>Não. A ideia é traduzir sua necessidade em uma solução simples de usar no dia a dia.</p></div></article>
-            <article class="faq-item"><h3><button type="button" aria-expanded="false" aria-controls="faq-2">Vocês criam soluções personalizadas?<span aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-2"><p>Sim. Cada projeto parte da rotina, objetivo e ferramentas que o negócio já utiliza.</p></div></article>
-            <article class="faq-item"><h3><button type="button" aria-expanded="false" aria-controls="faq-3">Posso começar com algo simples?<span aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-3"><p>Sim. Muitas soluções começam com uma landing page, um formulário ou uma automação pequena.</p></div></article>
-            <article class="faq-item"><h3><button type="button" aria-expanded="false" aria-controls="faq-4">O atendimento pode ser integrado ao WhatsApp?<span aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-4"><p>Sim. O WhatsApp pode ser usado como canal principal para captação, atendimento e vendas.</p></div></article>
-            <article class="faq-item"><h3><button type="button" aria-expanded="false" aria-controls="faq-5">Vocês oferecem suporte após a entrega?<span aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-5"><p>Sim. A entrega pode incluir orientação de uso, ajustes e suporte conforme o combinado.</p></div></article>
-            <article class="faq-item"><h3><button type="button" aria-expanded="false" aria-controls="faq-6">É possível usar inteligência artificial no meu negócio?<span aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-6"><p>Na maioria dos casos, sim. O ponto é escolher uma aplicação prática: atendimento, conteúdo, análise, organização ou automação.</p></div></article>
+          <div class="contact-actions">
+            <a class="button button-primary" href="https://wa.me/5521997224987" data-whatsapp-link>Conversar no WhatsApp <span aria-hidden="true">↗</span></a>
+            <a class="email-link" href="mailto:contato@m2solucoes.online" data-email-link>contato@m2solucoes.online</a>
           </div>
         </div>
       </section>
@@ -327,26 +230,15 @@
 
     <footer class="site-footer">
       <div class="container footer-grid">
-        <div>
-          <a class="footer-logo" href="#inicio" aria-label="M2 Soluções com IA - Início">
-            <img
-              src="assets/brand/logo-footer-horizontal.png"
-              alt="M2 Soluções com IA"
-              width="1426"
-              height="403"
-            />
-          </a>
-          <p>
-            Soluções digitais com inteligência artificial para pequenos negócios, equipes enxutas e
-            empresas que querem automatizar processos sem perder simplicidade.
-          </p>
-        </div>
-        <div><h2>Links rápidos</h2><ul><li><a href="#servicos">Serviços</a></li><li><a href="#beneficios">Benefícios</a></li><li><a href="#como-funciona">Como funciona</a></li><li><a href="#portfolio">Portfólio</a></li></ul></div>
-        <div><h2>Contato</h2><ul><li><a href="#" data-whatsapp-link>WhatsApp</a></li><li><a href="#" data-email-link>contato@m2solucoes.online</a></li></ul></div>
+        <a class="brand" href="#inicio" aria-label="M2 Soluções com IA, início">
+          <img src="assets/brand/logo-mark-home.webp" alt="" width="96" height="89" />
+          <span>M2 Soluções <span>com IA</span></span>
+        </a>
+        <p>© <span data-current-year></span> M2 Soluções com IA.</p>
+        <a href="#inicio" data-back-to-top>Voltar ao topo <span aria-hidden="true">↑</span></a>
       </div>
-      <div class="container footer-bottom"><p>© <span data-current-year></span> M2 Soluções com IA. Todos os direitos reservados.</p></div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
   </body>
 </html>
